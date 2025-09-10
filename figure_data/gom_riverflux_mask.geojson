@@ -1,0 +1,79 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Atchafalya_mask",
+        "components": "ocean",
+        "tags": "",
+        "author": "Dylan R. Schlichting",
+        "object": "region"
+      },
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -91.76293753044949,
+              29.839099301898273
+            ],
+            [
+              -91.7386315087963,
+              29.235755624895916
+            ],
+            [
+              -91.08443269090243,
+              29.215837026700427
+            ],
+            [
+              -91.08443269090243,
+              29.57235786182268
+            ],
+            [
+              -91.76293753044949,
+              29.839099301898273
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Mississippi_mask",
+        "components": "ocean",
+        "tags": "",
+        "author": "Dylan R. Schlichting",
+        "object": "region"
+      },
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -89.97751908306196,
+              29.310768929993827
+            ],
+            [
+              -90.06224043942278,
+              28.34818955147618
+            ],
+            [
+              -88.7354741334712,
+              28.361749936915672
+            ],
+            [
+              -88.75087801644568,
+              29.31075531006691
+            ],
+            [
+              -89.97751908306196,
+              29.310768929993827
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      }
+    }
+  ]
+}
